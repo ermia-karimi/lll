@@ -1,0 +1,45 @@
+{
+    "name": "tolera-license-generator",
+    "version": "1.0.0",
+    "description": "Tolera License Generator",
+    "main": "main.js",
+    "scripts": {
+        "start": "electron .",
+        "build": "electron-builder --mac --win"
+    },
+    "devDependencies": {
+        "electron": "^37.2.6",
+        "electron-builder": "^26.0.12"
+    },
+    "dependencies": {
+        "crypto-js": "^4.2.0"
+    },
+    "build": {
+        "appId": "com.tolera.licensegenerator",
+        "productName": "Tolera License Generator",
+        "directories": {
+            "output": "dist"
+        },
+        "files": [
+            "main.js",
+            "preload.js",
+            "index.html",
+            "style.css",
+            "app.js",
+            "rsa.js"
+        ],
+        "mac": {
+            "target": [
+                "dmg",
+                "zip"
+            ],
+            "category": "public.app-category.utilities"
+        },
+        "win": {
+            "target": [
+                "nsis",
+                "portable"
+            ]
+        }
+    }
+}

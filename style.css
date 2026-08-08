@@ -1,0 +1,535 @@
+/* ============================================================
+   Tolera License Generator
+   Premium Responsive UI
+   ============================================================ */
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #4f46e5;
+    --primary-hover: #4338ca;
+    --primary-soft: rgba(79, 70, 229, 0.10);
+
+    --background: #f6f7fb;
+    --surface: #ffffff;
+
+    --text: #111827;
+    --text-secondary: #6b7280;
+    --text-muted: #9ca3af;
+
+    --border: #e5e7eb;
+    --border-focus: #818cf8;
+
+    --success: #059669;
+
+    --radius: 14px;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+
+    font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "SF Pro Display",
+        "SF Pro Text",
+        "Segoe UI",
+        Roboto,
+        Arial,
+        sans-serif;
+
+    background:
+        radial-gradient(circle at 50% -20%,
+            rgba(79, 70, 229, 0.08),
+            transparent 45%),
+        var(--background);
+
+    color: var(--text);
+
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+
+/* ============================================================
+   App
+   ============================================================ */
+
+.app {
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* ============================================================
+   Header
+   ============================================================ */
+
+.header {
+    width: 100%;
+    height: 72px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 32px;
+
+    background: rgba(255, 255, 255, 0.88);
+
+    border-bottom: 1px solid var(--border);
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+}
+
+.logo {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 11px;
+
+    background:
+        linear-gradient(135deg,
+            #6366f1,
+            #4f46e5);
+
+    color: white;
+
+    font-size: 19px;
+    font-weight: 750;
+
+    box-shadow:
+        0 5px 14px rgba(79, 70, 229, 0.22);
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+
+    gap: 2px;
+}
+
+.brand-text h1 {
+    margin: 0;
+
+    font-size: 16px;
+    line-height: 1.2;
+
+    font-weight: 700;
+
+    letter-spacing: -0.2px;
+}
+
+.brand-text span {
+    font-size: 11px;
+
+    line-height: 1.2;
+
+    color: var(--text-secondary);
+
+    font-weight: 500;
+}
+
+
+/* ============================================================
+   Main
+   ============================================================ */
+
+.main {
+    flex: 1;
+
+    width: 100%;
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+
+    padding:
+        64px 24px 80px;
+}
+
+
+/* ============================================================
+   Card
+   ============================================================ */
+
+.card {
+    width: 100%;
+    max-width: 520px;
+
+    padding: 32px;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius);
+
+    box-shadow:
+        0 20px 50px rgba(15, 23, 42, 0.07),
+        0 2px 8px rgba(15, 23, 42, 0.03);
+}
+
+
+/* ============================================================
+   Card Header
+   ============================================================ */
+
+.card-title {
+    margin-bottom: 30px;
+}
+
+.card-title h2 {
+    margin: 0;
+
+    font-size: 21px;
+    line-height: 1.3;
+
+    font-weight: 700;
+
+    letter-spacing: -0.4px;
+}
+
+.card-title p {
+    margin: 7px 0 0;
+
+    color: var(--text-secondary);
+
+    font-size: 13px;
+
+    line-height: 1.5;
+}
+
+
+/* ============================================================
+   Fields
+   ============================================================ */
+
+.field {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 8px;
+
+    margin-bottom: 20px;
+}
+
+.field label {
+    font-size: 12px;
+
+    font-weight: 650;
+
+    color: #374151;
+}
+
+
+/* ============================================================
+   Input / Select
+   ============================================================ */
+
+input,
+select {
+    width: 100%;
+    height: 46px;
+
+    padding: 0 13px;
+
+    border: 1px solid #d1d5db;
+
+    border-radius: 9px;
+
+    background: #ffffff;
+
+    color: var(--text);
+
+    font-family: inherit;
+    font-size: 13px;
+
+    outline: none;
+
+    transition:
+        border-color 0.18s ease,
+        box-shadow 0.18s ease,
+        background 0.18s ease;
+}
+
+input::placeholder {
+    color: #9ca3af;
+}
+
+input:hover,
+select:hover {
+    border-color: #b8bdc7;
+}
+
+input:focus,
+select:focus {
+    border-color: var(--border-focus);
+
+    box-shadow:
+        0 0 0 3px var(--primary-soft);
+}
+
+
+/* ============================================================
+   Select
+   ============================================================ */
+
+select {
+    cursor: pointer;
+
+    appearance: none;
+    -webkit-appearance: none;
+
+    padding-right: 40px;
+
+    background-image:
+        linear-gradient(45deg,
+            transparent 50%,
+            #6b7280 50%),
+        linear-gradient(135deg,
+            #6b7280 50%,
+            transparent 50%);
+
+    background-position:
+        calc(100% - 16px) 19px,
+        calc(100% - 11px) 19px;
+
+    background-size:
+        5px 5px,
+        5px 5px;
+
+    background-repeat: no-repeat;
+}
+
+
+/* ============================================================
+   Generate Button
+   ============================================================ */
+
+#generateBtn {
+    width: 100%;
+    height: 46px;
+
+    margin-top: 8px;
+
+    border: none;
+    border-radius: 9px;
+
+    background:
+        linear-gradient(135deg,
+            #6366f1,
+            #4f46e5);
+
+    color: #ffffff;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 650;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 6px 14px rgba(79, 70, 229, 0.20);
+
+    transition:
+        transform 0.15s ease,
+        box-shadow 0.15s ease,
+        background 0.15s ease;
+}
+
+#generateBtn:hover {
+    background:
+        linear-gradient(135deg,
+            #585bf0,
+            #4338ca);
+
+    box-shadow:
+        0 8px 18px rgba(79, 70, 229, 0.27);
+
+    transform: translateY(-1px);
+}
+
+#generateBtn:active {
+    transform: translateY(0);
+
+    box-shadow:
+        0 4px 10px rgba(79, 70, 229, 0.18);
+}
+
+#generateBtn:focus-visible {
+    outline: none;
+
+    box-shadow:
+        0 0 0 3px rgba(79, 70, 229, 0.18),
+        0 6px 14px rgba(79, 70, 229, 0.20);
+}
+
+
+/* ============================================================
+   Status
+   ============================================================ */
+
+.status {
+    min-height: 20px;
+
+    margin-top: 15px;
+
+    text-align: center;
+
+    color: var(--success);
+
+    font-size: 12px;
+    font-weight: 550;
+}
+
+
+/* ============================================================
+   Selection
+   ============================================================ */
+
+::selection {
+    background: rgba(79, 70, 229, 0.18);
+
+    color: #111827;
+}
+
+
+/* ============================================================
+   Responsive - Tablet
+   ============================================================ */
+
+@media (max-width: 700px) {
+
+    .header {
+        height: 66px;
+
+        padding: 0 20px;
+    }
+
+    .main {
+        padding:
+            40px 18px 60px;
+    }
+
+    .card {
+        max-width: 100%;
+
+        padding: 26px;
+    }
+}
+
+
+/* ============================================================
+   Responsive - Mobile
+   ============================================================ */
+
+@media (max-width: 480px) {
+
+    .header {
+        height: 62px;
+
+        padding: 0 16px;
+    }
+
+    .logo {
+        width: 36px;
+        height: 36px;
+
+        border-radius: 10px;
+
+        font-size: 17px;
+    }
+
+    .brand-text h1 {
+        font-size: 15px;
+    }
+
+    .brand-text span {
+        font-size: 10px;
+    }
+
+    .main {
+        padding:
+            24px 12px 40px;
+    }
+
+    .card {
+        padding: 22px 18px;
+
+        border-radius: 12px;
+    }
+
+    .card-title {
+        margin-bottom: 24px;
+    }
+
+    .card-title h2 {
+        font-size: 19px;
+    }
+
+    .card-title p {
+        font-size: 12px;
+    }
+
+    input,
+    select,
+    #generateBtn {
+        height: 45px;
+    }
+}
+
+
+/* ============================================================
+   Very Small Screens
+   ============================================================ */
+
+@media (max-width: 340px) {
+
+    .main {
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+
+    .card {
+        padding: 20px 14px;
+    }
+}
+
+
+/* ============================================================
+   Reduced Motion
+   ============================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+}

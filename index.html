@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self';">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tolera License Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <header class="header">
+
+            <div class="brand">
+
+                <div class="logo">
+                    T
+                </div>
+
+                <div class="brand-text">
+                    <h1>Tolera</h1>
+                    <span>License Generator</span>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <main class="main">
+
+            <div class="card">
+
+                <div class="card-title">
+
+                    <h2>Generate License</h2>
+
+                    <p>
+                        Create a license for a Tolera machine.
+                    </p>
+
+                </div>
+
+
+                <div class="field">
+
+                    <label for="machineId">
+                        Machine ID
+                    </label>
+
+                    <input id="machineId" type="text" autocomplete="off" spellcheck="false"
+                        placeholder="Enter Machine ID">
+
+                </div>
+
+
+                <div class="field">
+
+                    <label for="licenseType">
+                        License Duration
+                    </label>
+
+                    <select id="licenseType">
+
+                        <option value="1day">
+                            1 Day
+                        </option>
+
+                        <option value="30days">
+                            30 Days
+                        </option>
+
+                        <option value="90days">
+                            90 Days
+                        </option>
+
+                        <option value="180days">
+                            180 Days
+                        </option>
+
+                        <option value="unlimited">
+                            Unlimited
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <button id="generateBtn" type="button">
+                    Generate License
+                </button>
+
+
+                <div id="status" class="status"></div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <script src="rsa.js"></script>
+
+</body>
+
+</html>
